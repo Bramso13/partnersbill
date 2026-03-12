@@ -1,0 +1,65 @@
+import type { Invoice } from "@/lib/types";
+
+export const invoices: Invoice[] = [
+  {
+    id: "inv_1",
+    number: "INV-001",
+    clientId: "cli_1",
+    entityId: "ent_1",
+    amount: 4500,
+    currency: "USD",
+    status: "paid",
+    dueDate: "2025-02-15",
+    issuedDate: "2025-01-15",
+    items: [
+      { id: "it_1", description: "Consulting services - January", quantity: 40, unitPrice: 150, amount: 6000 },
+      { id: "it_2", description: "Expenses reimbursement", quantity: 1, unitPrice: -1500, amount: -1500 },
+    ],
+    createdAt: "2025-01-14",
+  },
+  {
+    id: "inv_2",
+    number: "INV-002",
+    clientId: "cli_2",
+    entityId: "ent_1",
+    amount: 3200,
+    currency: "USD",
+    status: "sent",
+    dueDate: "2025-03-15",
+    issuedDate: "2025-02-15",
+    items: [
+      { id: "it_3", description: "Development sprint - February", quantity: 2, unitPrice: 1600, amount: 3200 },
+    ],
+    createdAt: "2025-02-14",
+  },
+  {
+    id: "inv_3",
+    number: "INV-003",
+    clientId: "cli_1",
+    entityId: "ent_1",
+    amount: 2800,
+    currency: "USD",
+    status: "overdue",
+    dueDate: "2025-02-28",
+    issuedDate: "2025-02-01",
+    items: [
+      { id: "it_4", description: "Advisory services - February", quantity: 14, unitPrice: 200, amount: 2800 },
+    ],
+    createdAt: "2025-01-31",
+  },
+  {
+    id: "inv_4",
+    number: "INV-004",
+    clientId: "cli_3",
+    entityId: "ent_1",
+    amount: 1500,
+    currency: "USD",
+    status: "draft",
+    dueDate: "2025-04-15",
+    issuedDate: "2025-03-12",
+    items: [
+      { id: "it_5", description: "Initial assessment", quantity: 1, unitPrice: 1500, amount: 1500 },
+    ],
+    createdAt: "2025-03-11",
+  },
+];
